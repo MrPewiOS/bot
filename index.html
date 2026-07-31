@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MrPawiOS Bot </title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #dbeafe;
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .donate-btn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .donate-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .cmd {
+      display: inline-block;
+      font-weight: bold;
+      background: #22c55e;
+      color: #082f1d;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .footer {
+      margin-top: 35px;
+      text-align: center;
+      color: #bfdbfe;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>MrPawiOS Bot</h1>
+      <p>
+        Bot giúp bạn quản lý nhóm hiệu quả hơn và
+        bảo vệ nội quy nhóm một cách nhanh chóng.
+      </p>
+      <a class="donate-btn" href="https://mrpewios.github.io/repo/donate.html">💖 Donate</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <div class="cmd">/help</div>
+        <h3>Hiển thị danh sách lệnh</h3>
+        <p>Giúp thành viên biết bot hỗ trợ những chức năng gì trong nhóm.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/love , /hate , /cute</div>
+        <h3>Lệnh thú vị</h3>
+        <p>Lệnh đánh giá mức độ của người dùng.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/cutdi</div>
+        <h3>Đuổi thành viên</h3>
+        <p>Loại thành viên khỏi nhóm khi vi phạm quy định hoặc hoạt động không phù hợp.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/cutxeo</div>
+        <h3>Cấm thành viên</h3>
+        <p>Ngăn thành viên truy cập lại nhóm trong thời gian dài hoặc vĩnh viễn.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/cammom</div>
+        <h3>Tắt quyền gửi tin nhắn</h3>
+        <p>Hạn chế thành viên gửi tin nhắn trong khoảng thời gian chỉ định.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/bocammom</div>
+        <h3>Mở khóa thành viên</h3>
+        <p>Gỡ lệnh mute sau khi thành viên đã hoàn thành cảnh cáo hoặc thời gian kết thúc.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/warn</div>
+        <h3>Cảnh cáo thành viên</h3>
+        <p>Nhắc nhở và ghi nhận hành vi vi phạm trước khi áp dụng biện pháp nặng hơn.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/xoatn</div>
+        <h3>Xóa tin nhắn</h3>
+        <p>Dọn sạch hội thoại hoặc xóa số lượng tin nhắn theo chỉ định.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/id</div>
+        <h3>Thông tin nhóm</h3>
+        <p>Hiển thị tên nhóm, số thành viên, trạng thái hoạt động hoặc tùy chỉnh liên quan.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/tag</div>
+        <h3>Tag admin trong nhóm</h3>
+        <p>Khuyến khích không nên dùng.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/phananh</div>
+        <h3>Báo cáo vi phạm</h3>
+        <p>Cho phép thành viên gửi báo cáo về hành vi bất thường để admin xử lý nhanh hơn.</p>
+      </div>
+
+      <div class="card">
+        <div class="cmd">/thoitiet</div>
+        <h3>Xem thời tiết</h3>
+        <p>Giúp bạn biết rõ thời tiết ở từng khu vực.</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      Bot quản lý group giúp nhóm hoạt động trật tự, chuyên nghiệp và an toàn hơn.
+    </div>
+  </div>
+</body>
+</html>
